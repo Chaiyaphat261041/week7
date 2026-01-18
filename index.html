@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <style>      
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Personal Profile</h1>
+        <p>ยินดีต้อนรับเข้าสู่หน้าประวัติส่วนตัวของฉัน</p>
+    </header>
+
+    <nav>
+        <a href="#about">About Me</a>
+        <a href="#video">My Video</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <div class="content-area">
+            
+            <article id="about">
+                <h2>ข้อมูลส่วนตัว</h2>
+                <img src="Ker.jpg" alt="Profile Picture" class="profile-img">
+                <p>สวัสดีครับ ผมชื่อ  นายชัยพัฒน์ จรัสแสนประเสริฐ </p>
+                <p> ชื่อเล่น : เกอร์ </p>
+                <p> อายุ : 27 ปี </p>
+                <p> ปัจจุบันศึกษา : อยู่มหาวิทยาลัยศรีปทุมวิทยาเขตขอนแก่น</p>
+                <p> สิ่งที่สนใจ : ผมมีความสนใจในด้านการเขียนโปรแกรมและการพัฒนาเว็บไซต์</p>
+            </article>
+
+            <article id="video">
+                <h2>สิ่งที่ฉันสนใจ </h2>
+                <div class="video-container">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/OuVCxtDn-Gs?si=uI6nJshffuJNk9jC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </article>
+
+        </div>
+
+        <aside id="contact" class="content">
+            <h3>ติดต่อเรา (Contact)</h3>
+            <p>หากมีข้อสงสัย สามารถกรอกฟอร์มด้านล่างนี้ได้เลยครับ</p>
+            <br>
+            <form action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="7640e1a4-0163-4554-9ef7-340540563a86">>
+                <label>ชื่อ:</label>
+                <input type="text" name="name" placeholder="ชื่อ-นามสกุล" required>
+                
+                <label>เบอร์โทร:</label>
+                <input type="tel" name="phone" placeholder="08x-xxx-xxxx">
+                
+                <label>อีเมล์:</label>
+                <input type="email" name="email" placeholder="example@mail.com" required>
+                
+                <label>ติดต่อสอบถาม:</label>
+                <textarea name="message" rows="4" placeholder="พิมพ์ข้อความของคุณที่นี่..."></textarea>
+                
+                <button type="submit">Submit</button>
+            </form>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Profile Website. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
